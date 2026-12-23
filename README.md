@@ -29,5 +29,9 @@ What I have covered 01 to 12 (Total: 80+ programs)
 
 12_Strings: strlen.c, strrev.c, strcpy.c, strcat.c, strcmp.c, strlwr_strupr.c, palindrome_string.c
 
+13_Pointers: basics.c,arrays.c,arrays_sum.c
+
+14_DMA func: malloc.c,calloc.c,realloc.c
+
 ##LEARNING IN PUBLIC
 ##GOAL : 2 MINI PROJECTS in first year 
